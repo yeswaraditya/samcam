@@ -9,7 +9,7 @@ MACOS_DIR="${CONTENTS_DIR}/MacOS"
 rm -rf "${BUNDLE_DIR}"
 mkdir -p "${MACOS_DIR}"
 
-swiftc -O -framework Cocoa Sources/main.swift -o "${MACOS_DIR}/${APP_NAME}"
+swiftc -O -framework Cocoa -framework AVFoundation -framework CoreMedia -framework QuartzCore Sources/main.swift -o "${MACOS_DIR}/${APP_NAME}"
 
 cat << 'PLIST' > "${CONTENTS_DIR}/Info.plist"
 <?xml version="1.0" encoding="UTF-8"?>
@@ -25,13 +25,13 @@ cat << 'PLIST' > "${CONTENTS_DIR}/Info.plist"
   <key>CFBundlePackageType</key>
   <string>APPL</string>
   <key>CFBundleShortVersionString</key>
-  <string>1.0.0</string>
+  <string>1.1.0</string>
   <key>CFBundleVersion</key>
-  <string>1.0.0</string>
+  <string>1.1.0</string>
   <key>LSUIElement</key>
   <true/>
   <key>NSCameraUsageDescription</key>
-  <string>SamCam checks the status of your connected Samsung TV webcam.</string>
+  <string>SamCam displays a live preview with zoom controls for your connected Samsung TV webcam.</string>
 </dict>
 </plist>
 PLIST

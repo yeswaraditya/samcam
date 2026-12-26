@@ -7,6 +7,7 @@ Samsung Smart TV webcams ship with **no onboard firmware**—the TV uploads firm
 
 SamCam wraps the open-source [`samsung-tvcam-fwloader`](https://github.com/ondrej-zary/samsung-tvcam-fwloader) in a native Swift menu-bar app with:
 - **Live status icon** in your macOS menu bar (*Ready*, *Needs Firmware*, or *Not Connected*)
+- **Live Camera Preview & Zoom In (`1.0x` to `4.0x`)** with a `+` button, smooth zoom slider, trackpad pinch/scroll zoom-in, and **Reset** (`1.0x`)
 - **One-click firmware upload** (`Load Firmware Now`)
 - **Auto-Load toggle** backed by a lightweight `LaunchAgent`
 - **Quick launch** for Photo Booth
@@ -26,6 +27,9 @@ chmod +x scripts/build.sh
 ./scripts/build.sh
 open dist/SamCam.app
 ```
+
+## Install via Release
+Download `SamCam-1.1.0.zip` from the [GitHub Releases](https://github.com/yeswaraditya/samcam/releases) page, unzip it, and open `SamCam.app`.
 
 ## Credits
 Firmware loader protocol and C utility by **Ondrej Zary**: [ondrej-zary/samsung-tvcam-fwloader](https://github.com/ondrej-zary/samsung-tvcam-fwloader).
