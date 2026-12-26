@@ -1,6 +1,13 @@
 # SamCam
 
-A lightweight macOS menu-bar app that brings discontinued **Samsung Smart TV webcams** (`VG-STC2000`, `VG-STC3000`, `VG-STC4000`, `VG-STC5000`) back to life on macOS.
+Revive discontinued Samsung Smart TV webcams on a Mac. Download and open the app. No compile step.
+
+- [Download SamCam 1.1.0 for Mac (zip)](https://github.com/yeswaraditya/samcam/releases/download/v1.1.0/SamCam-1.1.0.zip)
+- [Disk image](https://github.com/yeswaraditya/samcam/releases/download/v1.1.0/SamCam-1.1.0.dmg)
+
+Unzip, open `SamCam.app`, plug in the camera, and choose **Load Firmware Now**. Then use **Open Camera Preview** and zoom from `1.0x` to `4.0x`.
+
+Works with **VG-STC2000**, **VG-STC3000**, **VG-STC4000**, and **VG-STC5000**.
 
 ## Why?
 Samsung Smart TV webcams ship with **no onboard firmware**—the TV uploads firmware into the camera's RAM every time it connects. On macOS, the camera shows up as `USB2.0 UVC HQ WebCam` (`04e8:2061`) but outputs zero video frames until the firmware is loaded.
